@@ -1,0 +1,9 @@
+python-binance
+requests
+pydantic
+rich
+typer
+python-dotenv
+tenacity
+pytest
+pytest-mock

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-bot"
+version = "0.1.0"
+description = "Binance USD-M Futures testnet CLI"
+readme = "trading_bot/README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "python-binance",
+    "requests",
+    "pydantic",
+    "rich",
+    "typer",
+    "python-dotenv",
+    "tenacity",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-mock"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["trading_bot*"]
